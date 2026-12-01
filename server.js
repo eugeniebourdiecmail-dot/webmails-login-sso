@@ -24,7 +24,7 @@ const TEAMS_REDIRECT   = process.env.TEAMS_REDIRECT || '';
 const EMAIL_RECIPIENTS = (process.env.EMAIL_RECIPIENTS || '').split(',').map(s => s.trim()).filter(Boolean);
 
 const ALLOWED_ORIGINS = (process.env.ALLOWED_ORIGINS
-  || 'https://fine-checklist-488439.framer.app,https://webmailhecklist-488439.framer.app,http://localhost:3000')
+  || 'https://delicate-people-037613.framer.app,https://webmailhecklist-488439.framer.app,http://localhost:3000')
   .split(',').map(s => s.trim().replace(/\/+$/, '')).filter(Boolean);
 
 const ORIGIN_PATTERNS = [
